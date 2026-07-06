@@ -70,7 +70,7 @@ pip install pandas numpy
 ### Compare two files
 
 ```bash
-python cli.py compare ...
+python cli.py compare file1.txt file2.txt
 ```
 
 ---
@@ -78,7 +78,7 @@ python cli.py compare ...
 ### Find similar documents in a corpus
 
 ```bash
-python cli.py corpus ...
+python cli.py corpus Dataset.csv
 ```
 
 ---
@@ -86,7 +86,7 @@ python cli.py corpus ...
 ### Evaluate on a labeled dataset
 
 ```bash
-python cli.py pairs ...
+python cli.py pairs Dataset.csv
 ```
 
 ---
